@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/"
+      version="1"
+      bind-to-class="View.Requisitos">
+
+  <grid id="mainGrid"
+        binding="Requisitos"
+        layout-manager="GridLayoutManager"
+        row-count="6"
+        column-count="3"
+        hgap="12"
+        vgap="12">
+
+    <margin top="10" left="10" bottom="10" right="10"/>
+
+    <constraints>
+      <grid row="0" column="0"
+            row-span="1"
+            col-span="1"
+            vsize-policy="3"
+            hsize-policy="3"
+            anchor="0"
+            fill="3"/>
+    </constraints>
+
+    <border type="none"/>
+
+    <children>
+
+      <!-- ICONO -->
+      <component id="iconLabel" class="javax.swing.JLabel" binding="requisitoIcon">
+        <constraints>
+          <grid row="0" column="1"
+                row-span="1" col-span="1"
+                vsize-policy="0" hsize-policy="0"
+                anchor="0" fill="0"/>
+        </constraints>
+      </component>
+
+      <!-- CERTIFICADO -->
+      <component id="chkCertSi" class="javax.swing.JCheckBox" binding="ChBoxCertificado_t">
+        <constraints>
+          <grid row="1" column="0"
+                row-span="1" col-span="1"
+                vsize-policy="0" hsize-policy="0"
+                anchor="8" fill="0"/>
+        </constraints>
+        <properties>
+          <text value="Certificado ✔"/>
+        </properties>
+      </component>
+
+      <component id="chkCertNo" class="javax.swing.JCheckBox" binding="ChBoxCertificado_f">
+        <constraints>
+          <grid row="1" column="2"
+                row-span="1" col-span="1"
+                vsize-policy="0" hsize-policy="0"
+                anchor="4" fill="0"/>
+        </constraints>
+        <properties>
+          <text value="Certificado ✘"/>
+        </properties>
+      </component>
+
+      <!-- PAGO -->
+      <component id="chkPagoSi" class="javax.swing.JCheckBox" binding="ChBoxPago_t">
+        <constraints>
+          <grid row="2" column="0"
+                row-span="1" col-span="1"
+                vsize-policy="0" hsize-policy="0"
+                anchor="8" fill="0"/>
+        </constraints>
+        <properties>
+          <text value="Pago ✔"/>
+        </properties>
+      </component>
+
+      <component id="chkPagoNo" class="javax.swing.JCheckBox" binding="ChBoxPago_f">
+        <constraints>
+          <grid row="2" column="2"
+                row-span="1" col-span="1"
+                vsize-policy="0" hsize-policy="0"
+                anchor="4" fill="0"/>
+        </constraints>
+        <properties>
+          <text value="Pago ✘"/>
+        </properties>
+      </component>
+
+      <!-- MULTAS -->
+      <component id="chkMultasSi" class="javax.swing.JCheckBox" binding="ChBoxMultas_t">
+        <constraints>
+          <grid row="3" column="0"
+                row-span="1" col-span="1"
+                vsize-policy="0" hsize-policy="0"
+                anchor="8" fill="0"/>
+        </constraints>
+        <properties>
+          <text value="Multas ✔"/>
+        </properties>
+      </component>
+
+      <component id="chkMultasNo" class="javax.swing.JCheckBox" binding="ChBoxMultas_f">
+        <constraints>
+          <grid row="3" column="2"
+                row-span="1" col-span="1"
+                vsize-policy="0" hsize-policy="0"
+                anchor="4" fill="0"/>
+        </constraints>
+        <properties>
+          <text value="Multas ✘"/>
+        </properties>
+      </component>
+
+      <!-- BOTONES -->
+      <component id="btnGuardar" class="javax.swing.JButton" binding="aceptarCambiosButton">
+        <constraints>
+          <grid row="5" column="0"
+                row-span="1" col-span="1"
+                vsize-policy="0" hsize-policy="3"
+                anchor="0" fill="1"/>
+        </constraints>
+        <properties>
+          <text value="Guardar cambios"/>
+        </properties>
+      </component>
+
+      <component id="btnCancelar" class="javax.swing.JButton" binding="rechazarButton">
+        <constraints>
+          <grid row="5" column="2"
+                row-span="1" col-span="1"
+                vsize-policy="0" hsize-policy="3"
+                anchor="0" fill="1"/>
+        </constraints>
+        <properties>
+          <text value="Cancelar"/>
+        </properties>
+      </component>
+
+    </children>
+  </grid>
+
+  <!-- GRUPOS -->
+  <buttonGroups>
+    <group name="certificado">
+      <member id="chkCertSi"/>
+      <member id="chkCertNo"/>
+    </group>
+    <group name="pago">
+      <member id="chkPagoSi"/>
+      <member id="chkPagoNo"/>
+    </group>
+    <group name="multas">
+      <member id="chkMultasSi"/>
+      <member id="chkMultasNo"/>
+    </group>
+  </buttonGroups>
+
+</form>
+
+

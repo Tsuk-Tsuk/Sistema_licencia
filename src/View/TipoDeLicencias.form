@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="View.TipoDeLicencias">
+  <grid id="mainGrid" binding="Licencia" layout-manager="GridLayoutManager" row-count="5" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="12" vgap="12">
+    <margin top="15" left="25" bottom="15" right="25"/>
+    <constraints>
+      <xy x="0" y="0" width="500" height="400"/>
+    </constraints>
+    <properties>
+      <background color="-1"/>
+    </properties>
+    <border type="none"/>
+    <children>
+      <component id="lblTitulo" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="Segoe UI" size="22" style="1"/>
+          <foreground color="-13421773"/>
+          <text value="Emitir Licencia"/>
+        </properties>
+      </component>
+      <component id="lblSubTitulo" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="Segoe UI" size="14"/>
+          <foreground color="-13421773"/>
+          <text value="Ingrese la cédula:"/>
+        </properties>
+      </component>
+      <component id="txtCedula" class="javax.swing.JTextField" binding="txtCedula">
+        <constraints>
+          <grid row="3" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties/>
+      </component>
+      <component id="generarButton" class="javax.swing.JButton" binding="generarButton">
+        <constraints>
+          <grid row="4" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-6871766"/>
+          <font name="Segoe UI" size="14"/>
+          <foreground color="-1"/>
+          <text value="Generar"/>
+        </properties>
+      </component>
+    </children>
+  </grid>
+</form>

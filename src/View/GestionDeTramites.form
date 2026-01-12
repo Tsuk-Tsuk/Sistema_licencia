@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/"
+      version="1"
+      bind-to-class="View.GestionDeTramites">
+
+  <grid id="GestionTramitesP"
+        binding="GestionTramitesP"
+        layout-manager="GridLayoutManager"
+        row-count="3"
+        column-count="4"
+        hgap="10"
+        vgap="10">
+
+    <!-- OBLIGATORIOS -->
+    <margin top="15" left="15" bottom="15" right="15"/>
+    <constraints>
+      <xy x="0" y="0" width="650" height="500"/>
+    </constraints>
+    <properties>
+      <background color="-1"/>
+    </properties>
+    <border type="none"/>
+
+    <!-- 👇 ESTE ERA EL PROBLEMA -->
+    <children>
+
+      <!-- Combo Estado -->
+      <component id="comboEstado"
+                 class="javax.swing.JComboBox"
+                 binding="ComBoxEstado">
+        <constraints>
+          <grid row="0" column="0" row-span="1" col-span="2"
+                hsize-policy="3"
+                vsize-policy="0"
+                fill="1"
+                anchor="8"/>
+        </constraints>
+        <properties>
+          <model>
+            <item value="Pendiente"/>
+            <item value="APROBADO"/>
+            <item value="REPROBADO"/>
+            <item value="LicenciaEmitida"/>
+          </model>
+        </properties>
+      </component>
+
+      <!-- Botón Filtrar -->
+      <component id="btnFiltrar"
+                 class="javax.swing.JButton"
+                 binding="filtrarButton">
+        <constraints>
+          <grid row="0" column="2" row-span="1" col-span="2"
+                hsize-policy="3"
+                vsize-policy="0"
+                fill="1"
+                anchor="8"/>
+        </constraints>
+        <properties>
+          <text value="Filtrar"/>
+          <font name="Segoe UI" size="14" style="1"/>
+        </properties>
+      </component>
+
+      <!-- Tabla -->
+      <scrollpane id="scrollTabla">
+        <constraints>
+          <grid row="1" column="0" row-span="1" col-span="4"
+                hsize-policy="3"
+                vsize-policy="3"
+                fill="3"
+                anchor="0"/>
+        </constraints>
+        <border type="none"/>
+        <children>
+          <component id="table1"
+                     class="javax.swing.JTable"
+                     binding="table1"/>
+        </children>
+      </scrollpane>
+
+      <!-- Botones inferiores -->
+      <component id="btnReq"
+                 class="javax.swing.JButton"
+                 binding="registrarRequisitosButton">
+        <constraints>
+          <grid row="2" column="0" row-span="1" col-span="1"
+                hsize-policy="3"
+                vsize-policy="0"
+                fill="1"
+                anchor="8"/>
+        </constraints>
+        <properties>
+          <text value="Requisitos"/>
+        </properties>
+      </component>
+
+      <component id="btnExam"
+                 class="javax.swing.JButton"
+                 binding="registrarExamenButton">
+        <constraints>
+          <grid row="2" column="1" row-span="1" col-span="1"
+                hsize-policy="3"
+                vsize-policy="0"
+                fill="1"
+                anchor="8"/>
+        </constraints>
+        <properties>
+          <text value="Exámenes"/>
+        </properties>
+      </component>
+
+      <component id="btnDetalle"
+                 class="javax.swing.JButton"
+                 binding="verDetalleButton">
+        <constraints>
+          <grid row="2" column="2" row-span="1" col-span="1"
+                hsize-policy="3"
+                vsize-policy="0"
+                fill="1"
+                anchor="8"/>
+        </constraints>
+        <properties>
+          <text value="Ver Detalle"/>
+        </properties>
+      </component>
+
+      <component id="btnLic"
+                 class="javax.swing.JButton"
+                 binding="generarLicenciaButton">
+        <constraints>
+          <grid row="2" column="3" row-span="1" col-span="1"
+                hsize-policy="3"
+                vsize-policy="0"
+                fill="1"
+                anchor="8"/>
+        </constraints>
+        <properties>
+          <text value="Licencia"/>
+        </properties>
+      </component>
+
+    </children>
+  </grid>
+</form>
+

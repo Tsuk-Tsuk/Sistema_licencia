@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/"
+      version="1"
+      bind-to-class="View.Examenes">
+
+  <grid id="mainGrid"
+        binding="Examenes"
+        layout-manager="GridLayoutManager"
+        row-count="6"
+        column-count="3"
+        hgap="12"
+        vgap="12">
+
+    <margin top="15" left="20" bottom="15" right="20"/>
+
+    <constraints>
+      <grid row="0" column="0"
+            row-span="1"
+            col-span="1"
+            vsize-policy="3"
+            hsize-policy="3"
+            anchor="0"
+            fill="3"/>
+    </constraints>
+
+    <border type="none"/>
+
+    <children>
+
+      <!-- TITULO -->
+      <component id="lblTitulo" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="0" column="0"
+                row-span="1" col-span="2"
+                vsize-policy="0" hsize-policy="0"
+                anchor="8" fill="0"/>
+        </constraints>
+        <properties>
+          <font name="Segoe UI" size="22" style="1"/>
+          <text value="	Nota de exámenes"/>
+        </properties>
+      </component>
+
+      <!-- CEDULA -->
+      <component id="lblCedulaTxt" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="1" column="0"
+                row-span="1" col-span="1"
+                vsize-policy="0" hsize-policy="0"
+                anchor="8" fill="0"/>
+        </constraints>
+        <properties>
+          <font name="Segoe UI" size="14"/>
+          <text value="Cédula:"/>
+        </properties>
+      </component>
+
+      <component id="lblCedula" class="javax.swing.JLabel" binding="Labelcedula">
+        <constraints>
+          <grid row="1" column="1"
+                row-span="1" col-span="2"
+                vsize-policy="0" hsize-policy="0"
+                anchor="8" fill="0"/>
+        </constraints>
+      </component>
+
+      <!-- NOTA PRACTICA -->
+      <component id="lblNotaP" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="2" column="0"
+                row-span="1" col-span="1"
+                vsize-policy="0" hsize-policy="0"
+                anchor="8" fill="0"/>
+        </constraints>
+        <properties>
+          <font name="Segoe UI" size="14"/>
+          <text value="Nota práctica:"/>
+        </properties>
+      </component>
+
+      <component id="txtNotaP" class="javax.swing.JTextField" binding="txtNotaP">
+        <constraints>
+          <grid row="2" column="1"
+                row-span="1" col-span="2"
+                vsize-policy="0" hsize-policy="3"
+                anchor="8" fill="1"/>
+        </constraints>
+      </component>
+
+      <!-- NOTA TEORICA -->
+      <component id="lblNotaT" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="3" column="0"
+                row-span="1" col-span="1"
+                vsize-policy="0" hsize-policy="0"
+                anchor="8" fill="0"/>
+        </constraints>
+        <properties>
+          <font name="Segoe UI" size="14"/>
+          <text value="Nota teórica:"/>
+        </properties>
+      </component>
+
+      <component id="txtNotaT" class="javax.swing.JTextField" binding="txtNotaT">
+        <constraints>
+          <grid row="3" column="1"
+                row-span="1" col-span="2"
+                vsize-policy="0" hsize-policy="3"
+                anchor="8" fill="1"/>
+        </constraints>
+      </component>
+
+      <!-- PROMEDIO -->
+      <component id="lblPromedioTxt" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="4" column="0"
+                row-span="1" col-span="1"
+                vsize-policy="0" hsize-policy="0"
+                anchor="8" fill="0"/>
+        </constraints>
+        <properties>
+          <font name="Segoe UI" size="14" style="1"/>
+          <text value="PROMEDIO:"/>
+        </properties>
+      </component>
+
+      <component id="lblPromedio" class="javax.swing.JLabel" binding="promedio">
+        <constraints>
+          <grid row="4" column="1"
+                row-span="1" col-span="2"
+                vsize-policy="0" hsize-policy="0"
+                anchor="8" fill="0"/>
+        </constraints>
+      </component>
+
+      <!-- BOTON -->
+      <component id="btnIngresar" class="javax.swing.JButton" binding="ingresarNotasButton">
+        <constraints>
+          <grid row="5" column="0"
+                row-span="1" col-span="3"
+                vsize-policy="0" hsize-policy="3"
+                anchor="0" fill="1"/>
+        </constraints>
+        <properties>
+          <font name="Segoe UI" size="14" style="1"/>
+          <text value="Registrar notas"/>
+        </properties>
+      </component>
+
+    </children>
+  </grid>
+</form>

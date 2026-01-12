@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/"
+      version="1"
+      bind-to-class="View.VentanaAdministrador">
+
+  <grid id="mainPanel"
+        binding="PerfilAdmin"
+        layout-manager="GridLayoutManager"
+        row-count="6"
+        column-count="3"
+        same-size-horizontally="false"
+        same-size-vertically="false"
+        hgap="-1"
+        vgap="-1">
+
+    <margin top="20" left="20" bottom="20" right="20"/>
+
+    <constraints>
+      <xy x="0" y="0" width="600" height="450"/>
+    </constraints>
+
+    <border type="none"/>
+
+    <children>
+
+      <!-- Título -->
+      <component id="titleLabel" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="0"
+                column="0"
+                row-span="1"
+                col-span="3"
+                hsize-policy="0"
+                vsize-policy="0"
+                anchor="0"
+                fill="0"/>
+        </constraints>
+        <properties>
+          <font name="Segoe UI" size="24" style="1"/>
+          <text value="Panel de Administración"/>
+          <foreground color="-13421773"/>
+        </properties>
+      </component>
+
+      <!-- Tipo de usuario -->
+      <component id="lblTipoUsuario" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="1"
+                column="0"
+                row-span="1"
+                col-span="1"
+                hsize-policy="0"
+                vsize-policy="0"
+                anchor="8"
+                fill="0"/>
+        </constraints>
+        <properties>
+          <font name="Segoe UI" size="14"/>
+          <text value="Tipo de Usuario:"/>
+        </properties>
+      </component>
+
+      <component id="tipoUsuario"
+                 class="javax.swing.JLabel"
+                 binding="tipoUsuario">
+        <constraints>
+          <grid row="1"
+                column="1"
+                row-span="1"
+                col-span="2"
+                hsize-policy="0"
+                vsize-policy="0"
+                anchor="8"
+                fill="0"/>
+        </constraints>
+        <properties>
+          <text value="ADMINISTRADOR"/>
+        </properties>
+      </component>
+
+      <!-- Nombre de usuario -->
+      <component id="lblNombreUsuario" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="2"
+                column="0"
+                row-span="1"
+                col-span="1"
+                hsize-policy="0"
+                vsize-policy="0"
+                anchor="8"
+                fill="0"/>
+        </constraints>
+        <properties>
+          <font name="Segoe UI" size="14"/>
+          <text value="Nombre de Usuario:"/>
+        </properties>
+      </component>
+
+      <component id="nombreUsuario"
+                 class="javax.swing.JLabel"
+                 binding="nombreUsuario">
+        <constraints>
+          <grid row="2"
+                column="1"
+                row-span="1"
+                col-span="2"
+                hsize-policy="0"
+                vsize-policy="0"
+                anchor="8"
+                fill="0"/>
+        </constraints>
+        <properties>
+          <text value=""/>
+        </properties>
+      </component>
+
+      <!-- Botones fila 1 -->
+      <component id="btn1"
+                 class="javax.swing.JButton"
+                 binding="registrarSolicitantesButton">
+        <constraints>
+          <grid row="3"
+                column="0"
+                row-span="1"
+                col-span="1"
+                hsize-policy="3"
+                vsize-policy="0"
+                anchor="0"
+                fill="1"/>
+        </constraints>
+        <properties>
+          <text value="Solicitantes"/>
+        </properties>
+      </component>
+
+      <component id="btn2"
+                 class="javax.swing.JButton"
+                 binding="tramitesButton">
+        <constraints>
+          <grid row="3"
+                column="1"
+                row-span="1"
+                col-span="1"
+                hsize-policy="3"
+                vsize-policy="0"
+                anchor="0"
+                fill="1"/>
+        </constraints>
+        <properties>
+          <text value="Trámites"/>
+        </properties>
+      </component>
+
+      <component id="btn3"
+                 class="javax.swing.JButton"
+                 binding="generarButton">
+        <constraints>
+          <grid row="3"
+                column="2"
+                row-span="1"
+                col-span="1"
+                hsize-policy="3"
+                vsize-policy="0"
+                anchor="0"
+                fill="1"/>
+        </constraints>
+        <properties>
+          <text value="Licencias"/>
+        </properties>
+      </component>
+
+      <!-- Botones fila 2 -->
+      <component id="btn4"
+                 class="javax.swing.JButton"
+                 binding="usuariosButton">
+        <constraints>
+          <grid row="4"
+                column="0"
+                row-span="1"
+                col-span="1"
+                hsize-policy="3"
+                vsize-policy="0"
+                anchor="0"
+                fill="1"/>
+        </constraints>
+        <properties>
+          <text value="Usuarios"/>
+        </properties>
+      </component>
+
+      <component id="btn5"
+                 class="javax.swing.JButton"
+                 binding="reportesButton">
+        <constraints>
+          <grid row="4"
+                column="1"
+                row-span="1"
+                col-span="1"
+                hsize-policy="3"
+                vsize-policy="0"
+                anchor="0"
+                fill="1"/>
+        </constraints>
+        <properties>
+          <text value="Registro usuario"/>
+        </properties>
+      </component>
+
+      <component id="btn6"
+                 class="javax.swing.JButton"
+                 binding="licenciasButton">
+        <constraints>
+          <grid row="4"
+                column="2"
+                row-span="1"
+                col-span="1"
+                hsize-policy="3"
+                vsize-policy="0"
+                anchor="0"
+                fill="1"/>
+        </constraints>
+        <properties>
+          <text value="Historial"/>
+        </properties>
+      </component>
+
+      <!-- Cerrar sesión -->
+      <component id="btnCerrar"
+                 class="javax.swing.JButton"
+                 binding="cerrarSesionButton">
+        <constraints>
+          <grid row="5"
+                column="0"
+                row-span="1"
+                col-span="3"
+                hsize-policy="3"
+                vsize-policy="0"
+                anchor="0"
+                fill="1"/>
+        </constraints>
+        <properties>
+          <text value="Cerrar Sesión"/>
+          <background color="-13421773"/>
+          <foreground color="-1"/>
+        </properties>
+      </component>
+
+    </children>
+  </grid>
+</form>
+

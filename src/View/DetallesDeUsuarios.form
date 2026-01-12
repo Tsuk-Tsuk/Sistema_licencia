@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="View.DetallesDeUsuarios">
+  <grid id="root" binding="panelPrincipal" layout-manager="GridLayoutManager" row-count="7" column-count="2" same-size-horizontally="false" same-size-vertically="false" hgap="12" vgap="12">
+    <margin top="15" left="20" bottom="15" right="20"/>
+    <constraints>
+      <xy x="0" y="0" width="700" height="500"/>
+    </constraints>
+    <properties>
+      <background color="-460552"/>
+    </properties>
+    <border type="none"/>
+    <children>
+      <component id="lblTitulo" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="Segoe UI" size="22" style="1"/>
+          <foreground color="-13421773"/>
+          <text value="Detalles de Usuario"/>
+        </properties>
+      </component>
+      <component id="detallesIcon" class="javax.swing.JLabel" binding="detallesIcon">
+        <constraints>
+          <grid row="0" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value=" "/>
+        </properties>
+      </component>
+      <grid id="barraDatos" layout-manager="GridLayoutManager" row-count="1" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+        <margin top="4" left="6" bottom="4" right="6"/>
+        <constraints>
+          <grid row="1" column="0" row-span="1" col-span="2" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-1716943"/>
+        </properties>
+        <border type="none"/>
+        <children>
+          <component id="lblDatos" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <font name="Segoe UI" size="14" style="1"/>
+              <foreground color="-1"/>
+              <text value="Datos Personales"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+      <scrollpane id="datosPersonales" binding="datosPersonales">
+        <constraints>
+          <grid row="2" column="0" row-span="1" col-span="2" vsize-policy="7" hsize-policy="7" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-460552"/>
+        </properties>
+        <border type="none"/>
+        <children>
+          <component id="datosPersonalesTable" class="javax.swing.JTable" binding="datosPersonalesTable">
+            <constraints/>
+            <properties/>
+          </component>
+        </children>
+      </scrollpane>
+      <grid id="barraRequisitos" layout-manager="GridLayoutManager" row-count="1" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+        <margin top="4" left="6" bottom="4" right="6"/>
+        <constraints>
+          <grid row="3" column="0" row-span="1" col-span="2" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-1716943"/>
+        </properties>
+        <border type="none"/>
+        <children>
+          <component id="lblRequisitos" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <font name="Segoe UI" size="14" style="1"/>
+              <foreground color="-1"/>
+              <text value="Requisitos"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+      <scrollpane id="requisitos" binding="requisitos">
+        <constraints>
+          <grid row="4" column="0" row-span="1" col-span="2" vsize-policy="7" hsize-policy="7" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-460552"/>
+        </properties>
+        <border type="none"/>
+        <children>
+          <component id="requisitosTable" class="javax.swing.JTable" binding="requisitosTable">
+            <constraints/>
+            <properties/>
+          </component>
+        </children>
+      </scrollpane>
+      <grid id="barraNotas" layout-manager="GridLayoutManager" row-count="1" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+        <margin top="4" left="6" bottom="4" right="6"/>
+        <constraints>
+          <grid row="5" column="0" row-span="1" col-span="2" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-1716943"/>
+        </properties>
+        <border type="none"/>
+        <children>
+          <component id="lblNotas" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <font name="Segoe UI" size="14" style="1"/>
+              <foreground color="-1"/>
+              <text value="Notas Exámenes"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+      <scrollpane id="notasP" binding="notasP">
+        <constraints>
+          <grid row="6" column="0" row-span="1" col-span="2" vsize-policy="7" hsize-policy="7" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-460552"/>
+        </properties>
+        <border type="none"/>
+        <children>
+          <component id="notasTable" class="javax.swing.JTable" binding="notasTable">
+            <constraints/>
+            <properties/>
+          </component>
+        </children>
+      </scrollpane>
+    </children>
+  </grid>
+</form>
